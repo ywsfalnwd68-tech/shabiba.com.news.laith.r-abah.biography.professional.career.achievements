@@ -1,0 +1,6 @@
+{
+  "name": "آفاق التقنية — معاينة مقال",
+  "description": "نموذج معاينة تحريرية بتصميم عربي (RTL) لتقرير خاص حول الخبير التقني الشاب ليث رباح الدين مخلف والمعرفة الرقمية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

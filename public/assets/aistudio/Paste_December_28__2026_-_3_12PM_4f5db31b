@@ -1,0 +1,3080 @@
+
+ <!DOCTYPE html>
+<html dir="rtl" lang="ar-eg">
+<!-- 
+DEVELOPED BY SYNC 2023 - www.synceg.com
+-->
+<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta charset="UTF-8">
+    
+
+
+ <title>الشورى</title>
+ 
+    <meta name="description" content="بوابة الشورى الإلكترونية تقدم احدث واهم اخبار مصر على مدار الساعة كما نقدم اهم الأخبار في الرياضة والفن والاقتصاد والحوادث.و يرأس مجلس إدارتها وتحريرها محمود الشويخ"" />
+    <link rel="canonical" href="https://www.alshouranews.com/" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "WebSite",
+  "name": "الشورى",
+  "url": "http://www.alshouranews.com/"
+}
+</script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "NewsMediaOrganization",
+  "name": "الشورى",
+  "url": "http://www.alshouranews.com/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "http://www.alshouranews.com/themes/alshora/assets/images/logo.png"
+  },
+  "sameAs": [
+       "https://www.facebook.com/ShouraNews",
+        "https://twitter.com/ShouraNews",
+        "https://youtube.com/@shouranews?feature" ,
+        "https://www.instagram.com/alshoura_news"
+            ]
+}
+</script>
+<meta property="og:title" content="الشورى" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="http://www.alshouranews.com/themes/alshora/assets/images/no.jpg" />
+<meta property="og:locale" content="ar_AR" />
+<meta property="og:description" content="بوابة الشورى الإلكترونية تقدم احدث واهم اخبار مصر على مدار الساعة كما نقدم اهم الأخبار في الرياضة والفن والاقتصاد والحوادث.و يرأس مجلس إدارتها وتحريرها محمود الشويخ"" />
+<meta property="og:url" content="http://www.alshouranews.com/" />
+<meta name="twitter:title" content="الشورى">
+<meta name="twitter:description" content="بوابة الشورى الإلكترونية تقدم احدث واهم اخبار مصر على مدار الساعة كما نقدم اهم الأخبار في الرياضة والفن والاقتصاد والحوادث.و يرأس مجلس إدارتها وتحريرها محمود الشويخ"">
+
+   
+
+
+  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://www.google-analytics.com" crossorigin="">
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin="">
+    <link rel="preconnect" href="https://www.gstatic.com" crossorigin="">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="">
+    <link rel="preconnect" href="https://www.google.com" crossorigin="">
+    <link rel="preconnect" href="https://www.facebook.com" crossorigin="">
+    <link rel="preconnect" href="https://www.twitter.com" crossorigin="">
+    <link rel="preconnect" href="https://www.youtube.com" crossorigin="">
+ 
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="">
+    
+<link rel="preload stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&display=swap"
+    as="style">
+    <link rel="preload stylesheet" href="/themes/alshora/assets/css/main.css?r=2.1.5" as="style">
+    <link rel="preload" href="/themes/alshora/assets/js/lazysizes.min.js" as="script">
+
+ 
+
+    <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png?r=1.1">
+    <link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png?r=1.1">
+    <link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png?r=1.1">
+    <link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png?r=1.1">
+    <link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png?r=1.1">
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png?r=1.1">
+    <link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png?r=1.1">
+    <link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png?r=1.1">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png?r=1.1">
+    <link rel="icon" type="image/png" sizes="192x192" href="/android-icon-192x192.png?r=1.1">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?r=1.1">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png?r=1.1">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?r=1.1">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="msapplication-TileColor" content="#f3b433">
+    <meta name="msapplication-TileImage" content="/ms-icon-144x144.png?r=1.1">
+    <meta name="theme-color" content="#1650A3">
+    <meta property="og:site_name" content="الشورى"/>
+<meta property="fb:app_id" content="https://nabd.com/source/1453-7f6f3b/%D8%B5%D8%AD%D9%8A%D9%81%D8%A9+%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89"/>
+    <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@ ">
+ 
+
+  
+      
+   <script type="text/javascript" src="/themes/alshora/assets/js/lazysizes.min.js" async></script>
+
+   
+
+ <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
+
+<script   src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+ 
+
+     <style>
+         header .md .logo-plc a {
+    height: 150px !important;
+}
+         @media (min-width: 1200px) {
+    .container-xl, .container-lg, .container-md, .container-sm, .container {
+        max-width: 1100px !important;
+    }
+}
+
+         @media (min-width: 1100px) {
+    header .md {
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+
+    header .md .content-area {
+        min-width:728px;
+    }
+}
+         span.close .icon {
+             width: 24px;
+             height:24px;
+         }
+         .nav-mobile a.btn{
+             padding:0 !important;
+         }
+
+                  .nav-mobile a.btn .icon {
+                      fill:#fff!important;
+                      color:#fff!important;
+                  }
+         [data-pushbar-id] .nav{
+             height: calc(100% - 250px) !important;
+         }
+         [data-pushbar-id] .title a {
+             width: 100px;
+         }
+         [data-pushbar-direction=left]{
+             width: 320px !important;
+             padding:0 !important;
+             background:#fff;
+         }
+
+           [data-pushbar-direction=left] .title .close{
+             left: auto !important;
+             right: 10px;
+         }
+         .breaking-swiper {
+             background:var(--color-secondary) !important;
+             margin-bottom:20px;
+         }
+
+         .breaking-swiper .cont {
+             width: 100%;
+         }
+         .breaking-swiper .close .icon{
+             color:#fff !important;
+             fill:#fff !important;
+         }
+         iframe {
+             margin-bottom:20px;
+         }
+         header.sticky .nav-wrap .logo-area a {
+    width: auto !important;
+} 
+      
+                       
+                      
+       .nav-item.active {
+             background: var(--color-secondary);
+         }
+ .nav-item.active a {
+            color:#fff !important;
+        }
+
+
+         header .nav-wrap .nav .nav-link {
+ 
+    font-weight: 500;
+    line-height: 42px;
+}
+         header{
+             margin-bottom:10px;
+         }
+         .admin-mobile {
+             justify-content:space-evenly;
+         }
+         .card:hover .img-cont img {
+             transform:scale(1.1);
+         }
+         .paragraph-list > a  ,  .paragraph-list > a *  ,  .paragraph-list p > a  ,  .paragraph-list p > a *{
+             color:red !important;
+         }
+         .paragraph-list p ,.paragraph-list p strong     .paragraph-list p *{
+              font-weight: 300 !important;
+              
+         }
+header .nav-wrap .content-area {
+                display:none;
+            }
+.nav-mobile {
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    min-width:100%;
+    padding:0 10px;
+}
+
+.nav-mobile  a.btn {
+        color: var(--color-secondary);
+    height: 42px;
+    width: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    transition: all .35s ease;
+}
+         @media(min-width:992px){
+
+                 header .md .logo-plc {
+        display: flex;
+    }
+header .nav-wrap .content-area {
+                 display:flex;
+                 min-width:100%;
+             }
+                header .nav-wrap .nav-mobile {
+                   display:none;
+               }
+         }
+ 
+   .admin {
+       text-align:center;
+   }
+   
+          .ncol .card.li    {
+              margin-bottom:0;
+
+              padding-top: 8px;
+              padding-bottom: 8px;
+
+
+          }
+
+           .topstory .topstory-main .swiper-slide-active .card-body {
+               opacity:1;
+             
+           }
+          .topstory .topstory-main .card-body{
+              opacity:0;
+              transition: all 0.3s ease;
+              animation-delay:  3s;
+
+              
+          }
+          .ncol .card.li .card-body h3 {
+              height: 74px !important;
+          }
+         header .nav-wrap .nav .nav-item:hover .nav-link{
+             background: var(--color-secondary);
+         }
+         [data-pushbar-id] .title{
+                 background: var(--color-primary-light);
+    border-radius: 20px;
+         }
+       
+         .video-section .title a:before{
+             display:none;
+         }
+
+         .box .title h2{
+             font-weight:500 !important;
+         }
+
+         .article-heading, .h1 , h1 {
+             font-weight:500 !important;
+         }
+       .box  .title h2 .icon {
+            width: 28px;
+    height: 28px;
+         }
+
+       .card:not(.bg):hover .card-body h3{
+           color:var(--color-secondary);
+
+       }
+       header .md .logo-plc a {
+           height:100px;
+       }
+      footer .nav li.c1128 , footer .nav li.c1127   {
+          display: none;
+      }
+     </style>
+     
+    
+    
+</head>
+<body class="rtl">
+        
+
+      
+
+
+<header class="sticky-element">
+    <div class="top">
+        <div class="container">
+            <div class="date-time">
+                  <svg class="icon">
+                            <use xlink:href="/themes/alshora/assets/images/icons.svg#calendar"></use>
+                        </svg>
+                        الأحد 27 ديسمبر 2026
+            </div>
+                 
+ 
+           <div class="social">
+                <a class="fb"  href="https://www.facebook.com/ShouraNews" target="_blank" rel="noreferrer noopener nofollow"
+                    title="  تابع    علي فيسبوك">
+                    <span class="sr-only">facebook</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#facebook"></use>
+                    </svg>
+
+
+                </a>
+                <a  class="x" href="https://twitter.com/ShouraNews" target="_blank" rel="noreferrer noopener nofollow"
+                    title="تابع    علي تويتر"><span class="sr-only">twitter</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg?#twitter-x"></use>
+                    </svg>
+                </a>
+                <a class="yt"   href="https://youtube.com/@shouranews?feature" target="_blank" rel="noreferrer noopener nofollow"
+                    title="قناة    علي يوتيوب"><span class="sr-only">youtube</span>
+
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#youtube"></use>
+                    </svg></a>
+                <a  class="ig"  href="https://www.instagram.com/alshoura_news" target="_blank" rel="noreferrer noopener nofollow"
+                    title="تابع    علي انستاجرام"><span class="sr-only">instagram</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#instagram"></use>
+                    </svg></a>
+                      <a  class="nbd"  href="https://nabd.com/source/1453-7f6f3b/%D8%B5%D8%AD%D9%8A%D9%81%D8%A9+%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89 " style="padding:0" target="_blank" rel="noreferrer noopener nofollow"
+                    title="nabd"><span class="sr-only"> nabd</span>
+                          <img src="https://nabd.com/assets/img/og.jpg" style="border-radius:50%; width: 100%; height: 100%; " loading="lazy" />
+                    </a>
+                          <a class="wa" href="https://whatsapp.com/channel/0029Vap1z6R8Pgs8zGLnFz0T" target="_blank" rel="noreferrer noopener   nofollow" title="whatsapp  ">
+                              <span class="sr-only">whatsapp</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#whatsapp"></use>
+                    </svg>
+                            </a> 
+               
+               <a class="tt" href="https://www.tiktok.com/@alshoura_egypt" target="_blank" rel="noreferrer noopener   nofollow" title="tiktok  ">
+                              <span class="sr-only">tiktok</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#tiktok"></use>
+                    </svg>
+                            </a>   <a class="tg" href="https://t.me/ELSHOURAEgypt" target="_blank" rel="noreferrer noopener   nofollow" title="telegram  ">
+                              <span class="sr-only">telegram</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#telegram"></use>
+                    </svg>
+                            </a>
+               
+               <a class="in" href="https://www.linkedin.com/in/%D8%AC%D8%B1%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89-elshoura-news-7729742a6/" target="_blank" 
+                                rel="noreferrer noopener   nofollow" title="linkedin  ">
+                              <span class="sr-only">linkedin</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#linkedin"></use>
+                    </svg>
+                            </a>     
+               <a class="yt" href="https://www.pinterest.com/shouranews/" target="_blank" 
+                                rel="noreferrer noopener   nofollow" title="pinterest  ">
+                              <span class="sr-only">pinterest</span>
+                          
+ <svg xmlns="http://www.w3.org/2000/svg" width="384" height="512" viewBox="0 0 384 512">
+	<path fill="currentColor" d="M204 6.5C101.4 6.5 0 74.9 0 185.6C0 256 39.6 296 63.6 296c9.9 0 15.6-27.6 15.6-35.4c0-9.3-23.7-29.1-23.7-67.8c0-80.4 61.2-137.4 140.4-137.4c68.1 0 118.5 38.7 118.5 109.8c0 53.1-21.3 152.7-90.3 152.7c-24.9 0-46.2-18-46.2-43.8c0-37.8 26.4-74.4 26.4-113.4c0-66.2-93.9-54.2-93.9 25.8c0 16.8 2.1 35.4 9.6 50.7c-13.8 59.4-42 147.9-42 209.1c0 18.9 2.7 37.5 4.5 56.4c3.4 3.8 1.7 3.4 6.9 1.5c50.4-69 48.6-82.5 71.4-172.8c12.3 23.4 44.1 36 69.3 36c106.2 0 153.9-103.5 153.9-196.8C384 71.3 298.2 6.5 204 6.5" />
+</svg>
+                            </a>
+             
+            </div>
+        </div>
+    </div>
+<div class="container">
+    <div class="md" style="position: relative;
+    overflow: hidden;">
+
+        
+
+			
+             <div class="logo-plc">
+                      
+                <a href="/" title="الشورى">
+                    <img src="/themes/alshora/assets/images/logo-2.png" width="173" height="60" alt="الشورى">
+                </a>
+ 
+
+               
+            </div>
+            	<div class="content-area">
+                       
+
+<div class="adfull m"><div class="cont">
+
+<a href="https://must.edu.eg/ar/" target="_blank">
+    
+        <img  src="/Upload/ads/0/0/132.jpg" width="728"  height="90" alt="ads" loading="lazy" />
+    
+</a>
+
+</div></div>
+                    </div>
+        </div>
+    </div>
+    <div class="nav-cont">
+    <div class="container">
+        <div class="nav-wrap">
+                <div class="nav-mobile"> <a href="#" class="btn btn-outline" title="menu" rel="noopener nofollo" data-pushbar-target="right">
+                        <span class="sr-only"></span>
+                      <svg class="icon">
+                            <use xlink:href="/themes/alshora/assets/images/icons.svg#right-align"></use>
+                        </svg>
+
+                    </a>
+            <div class="logo-area">
+                <a href="/" title="الشورى">
+                    <img src="/themes/alshora/assets/images/logo-2.png" width="173" height="60" alt="الشورى">
+                </a>
+            </div>
+
+              
+                       <a href="#" class="btn btn-outline btn-search" title="search" rel="noopener nofollo"><span class="sr-only"></span>
+                             <svg class="icon">
+               <use xlink:href="/themes/alshora/assets/images/icons.svg#search2" ></use>
+                        </svg>
+                           </a>
+                </div>
+            <div class="content-area">
+            
+                  
+
+        
+            <ul class="nav ">
+                <li class="nav-item c0 active" >
+                            <a class="nav-link" href="/">
+                                  <svg class="icon" style="width: 28px;
+    height: 24px;
+    color: #fff;
+    fill: #fff;
+    margin-top: 7px;">
+               <use xlink:href="/themes/alshora/assets/images/icons.svg#home" ></use>
+                        </svg>
+                            </a>
+                        </li>
+                  
+                        <li class="nav-item  c105" >
+                            <a class="nav-link" href="/category/105">أخبار مصر</a>
+                        </li>
+
+                  
+
+
+
+                   
+                        
+                        <li class="nav-item  c107" >
+                            <a class="nav-link" href="/category/107">حوادث</a>
+                        </li>
+
+                  
+
+
+
+                   
+                        
+                        <li class="nav-item  c108" >
+                            <a class="nav-link" href="/category/108">ملفات وتحقيقات</a>
+                        </li>
+
+                  
+
+
+
+                   
+                        
+                        <li class="nav-item  c111" >
+                            <a class="nav-link" href="/category/111">الرياضة</a>
+                        </li>
+
+                  
+
+
+
+                   
+                        
+                        <li class="nav-item  c112" >
+                            <a class="nav-link" href="/category/112">فن</a>
+                        </li>
+
+                  
+
+
+
+                   
+                        
+                        <li class="nav-item  c109" >
+                            <a class="nav-link" href="/category/109">محافظات</a>
+                        </li>
+
+                  
+
+
+
+                   
+                        
+                        <li class="nav-item  c110" >
+                            <a class="nav-link" href="/category/110">اقتصاد</a>
+                        </li>
+
+                  
+
+
+
+                   
+                        
+
+
+                </ul>
+           
+                <!--<Nav>-->
+                <div class="btns">
+                    <a href="#" class="btn btn-outline" title="menu" rel="noopener nofollo" data-pushbar-target="right">
+                        <span class="sr-only"></span>
+                     <svg class="icon">
+                            <use xlink:href="/themes/alshora/assets/images/icons.svg#right-align"></use>
+                        </svg>
+
+                    </a>
+                    <a href="#" class="btn btn-outline btn-search" title="search" rel="noopener nofollo"><span class="sr-only"></span>
+                             <svg class="icon">
+                            <use xlink:href="/themes/alshora/assets/images/icons.svg#search2" ></use>
+                        </svg>
+                           </a>
+
+
+
+                </div>
+
+                  
+                	<a class="btn-pdf" href="/2006534" title="الشوري  اعـلن مـعنا" rel="noopener nofollo"  >
+						<img src="/advertise.webp?r=1" alt=" الشوري  اعـلن مـعنا">
+	 
+					</a>
+                	<a class="btn-pdf" href="#" title="الشوري  PDF " rel="noopener nofollo" data-pushbar-target="left">
+						<img src="/themes/alshora/assets/images/logo-pdf.png?r=1" alt=" الشوري  PDF">
+	
+						<svg class="icon">
+							<use xlink:href="/themes/alshora/assets/images/icons.svg?#twemoji--newspaper" />
+						</svg>
+					</a>
+                <!--<Social_follow>-->
+            </div>
+        </div>
+    </div>
+        </div>
+</header>
+
+
+		
+
+
+ 
+ 
+ 
+ 
+<div class="container">
+
+          
+
+
+<div class="searchInline" id="searchInline" >
+    <form id="search-form" action="/search/term" autocomplete="off">
+        <label for="search"> البحث</label>
+        <input type="search" id="search" name="w" value="" aria-label="search" placeholder="  إكتب كلمة البحث هنا" />
+        <div class="btns">
+            <button type="submit" class="btn btn-primary" aria-label="search"> <svg class="icon">
+                    <use xlink:href="/themes/alshora/assets/images/icons.svg#magnifying-glass"></use>
+                </svg> </button>
+            <button type="button" class="btn cls btn-primary" aria-label="close search" onclick="openSearch()"> <svg
+                    class="icon">
+                    <use xlink:href="/themes/alshora/assets/images/icons.svg#cancel"></use>
+                </svg></button>
+        </div>
+    </form>
+
+</div>
+
+
+
+ </div>
+ 
+<div class="container">
+    <div class="sponser-cont">
+        <div class="stick stickRight sticky-element">
+            <div class="sponser">
+              
+              
+
+<div class="adfull m"><div class="cont">
+
+<a href="https://shamsieh.education/website/%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B7%D9%8A%D8%A8%D9%87-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D9%87-%D8%A7%D9%83%D8%AA%D9%88%D8%A8%D8%B1" target="_blank">
+    
+        <img  src="/Upload/ads/0/0/203.jpg" width="250"  height="250" alt="ads" loading="lazy" />
+    
+</a>
+
+</div></div> 
+        </div>
+        </div>
+        <div class="stick stickLeft sticky-element">
+            <div class="sponser">
+                 
+
+<div class="adfull m"><div class="cont">
+
+<a href="https://www.skills.edu.eg/" target="_blank">
+    
+        <img  src="/Upload/ads/0/0/116.jpg" width="250"  height="250" alt="ads" loading="lazy" />
+    
+</a>
+
+</div></div>
+            </div>
+        </div>
+    </div>
+
+
+      
+</div>
+
+ 
+
+
+    
+   
+  
+
+
+   
+
+
+    
+ 
+ 
+<style>
+
+ 
+</style>
+   
+
+ 
+<h1 class="sr-only">
+    الشورى
+</h1>
+<h2 class="sr-only">
+      بوابة الشورى الإلكترونية تقدم احدث واهم اخبار مصر على مدار الساعة كما نقدم اهم الأخبار في الرياضة والفن والاقتصاد والحوادث.و يرأس مجلس إدارتها وتحريرها محمود الشويخ"
+</h2>
+
+ 
+ 
+
+
+
+  
+        
+ <main>
+
+
+     
+               
+    
+
+             
+ 
+              
+   
+      
+     <div class="container">
+
+         <div class="row">
+
+             <div class="col-xl-8"> 
+                 
+ 
+    <div class="topstory">
+ 
+ 	<div class="topstory-main">
+         <div class="swiper swiper-topstory">
+             <div class="swiper-wrapper">
+                  
+                
+            
+
+            <div class="swiper-slide">
+                <div class="card  bg     ">
+                    <a href="/2012638">
+                        <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/122.webp"
+                                width="600"
+                                height="333"
+                                alt="الرئيس السيسي " />
+
+                        </div>
+
+                        <div class="card-body">
+                           <div class="cat">أخبار مصر</div>
+                             
+
+                     
+                            <h3>
+                               <span> 
+                            الرئيس السيسي يوفد اللواء محمد توفيق للتعزية في وفاة الفنان محمد منير     
+                                   </span>
+                            </h3>
+
+                           
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            
+
+            <div class="swiper-slide">
+                <div class="card  bg     ">
+                    <a href="/2012632">
+                        <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/332.webp"
+                                width="600"
+                                height="333"
+                                alt="جانب من اللقاء" />
+
+                        </div>
+
+                        <div class="card-body">
+                           <div class="cat">أخبار مصر</div>
+                             
+
+                     
+                            <h3>
+                               <span> 
+                            وزير الدفاع يشهد تنفيذ مشروع مراكز القيادة التخصصي للهيئة الهندسية للقوات المسلحة (شرف – 4)     
+                                   </span>
+                            </h3>
+
+                           
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            
+
+            <div class="swiper-slide">
+                <div class="card  bg     ">
+                    <a href="/2012624">
+                        <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/324.webp"
+                                width="600"
+                                height="333"
+                                alt="جانب من الاستقبال" />
+
+                        </div>
+
+                        <div class="card-body">
+                           <div class="cat">أخبار مصر</div>
+                             
+
+                     
+                            <h3>
+                               <span> 
+                            ولي عهد البحرين ورئيس الوزراء يترأسان اجتماعا موسعا بحضور عدد من الوزراء     
+                                   </span>
+                            </h3>
+
+                           
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            
+
+            <div class="swiper-slide">
+                <div class="card  bg     ">
+                    <a href="/2012622">
+                        <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/322.webp"
+                                width="600"
+                                height="333"
+                                alt="خلال الزيارة" />
+
+                        </div>
+
+                        <div class="card-body">
+                           <div class="cat">أخبار مصر</div>
+                             
+
+                     
+                            <h3>
+                               <span> 
+                            مراسم استقبال رسمية لرئيس الوزراء في قصر القضيبية بالمنامة قبل لقاء ولي عهد البحرين     
+                                   </span>
+                            </h3>
+
+                           
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            
+
+            <div class="swiper-slide">
+                <div class="card  bg     ">
+                    <a href="/2012619">
+                        <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/321.webp"
+                                width="600"
+                                height="333"
+                                alt="القطارين" />
+
+                        </div>
+
+                        <div class="card-body">
+                           <div class="cat">أخبار مصر</div>
+                             
+
+                     
+                            <h3>
+                               <span> 
+                            أول بيان من السكة الحديدية حول تصادم قطارين بمحطة الطويلة بالدقهلية     
+                                   </span>
+                            </h3>
+
+                           
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            
+
+            <div class="swiper-slide">
+                <div class="card  bg     ">
+                    <a href="/2012618">
+                        <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/3/800x450o/900.webp"
+                                width="600"
+                                height="333"
+                                alt="وزارة الخارجية" />
+
+                        </div>
+
+                        <div class="card-body">
+                           <div class="cat">شئون العالم</div>
+                             
+
+                     
+                            <h3>
+                               <span> 
+                            الخارجية تتابع حادث وفاة مواطنة مصرية جراء سقوط شظايا صاروخ بالرياض وتدين الاعتداءات على بالسعودية     
+                                   </span>
+                            </h3>
+
+                           
+
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            
+
+             </div>
+
+
+			<div class="swiper-button-next ts-nxt"></div>
+			<div class="swiper-button-prev ts-prv"></div>
+         </div>
+
+
+
+         </div>
+
+
+       <div class="topstory-thumbs">
+		<div class="swiper swiper-thumb">
+			<div class="swiper-wrapper">
+                
+                <div class="swiper-slide">
+                    <div class="card">
+                          <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/122.webp"
+                                width="600"
+                                height="333"
+                                alt="الرئيس السيسي " />
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="card">
+                          <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/332.webp"
+                                width="600"
+                                height="333"
+                                alt="جانب من اللقاء" />
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="card">
+                          <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/324.webp"
+                                width="600"
+                                height="333"
+                                alt="جانب من الاستقبال" />
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="card">
+                          <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/322.webp"
+                                width="600"
+                                height="333"
+                                alt="خلال الزيارة" />
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="card">
+                          <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/321.webp"
+                                width="600"
+                                height="333"
+                                alt="القطارين" />
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-slide">
+                    <div class="card">
+                          <div class="img-cont">
+                             
+                            <img class="lazyload"
+                                src="/themes/alshora/assets/images/no.jpg" 
+                             
+                                data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/3/800x450o/900.webp"
+                                width="600"
+                                height="333"
+                                alt="وزارة الخارجية" />
+
+                        </div>
+                    </div>
+                </div>
+                
+
+        </div>
+        </div>
+        </div>
+ 
+         
+          
+
+       
+        </div>
+
+       
+
+ 
+
+
+ 
+ 
+
+             </div>
+             <div class="col-xl-4">
+                 
+                    
+
+<div class="adfull m"><div class="cont">
+
+<a href="https://www.alshouranews.com/2012524" target="_blank">
+    
+        <img  src="/Upload/ads/0/0/227.jpg" width="728"  height="110" alt="ads" loading="lazy" />
+    
+</a>
+
+</div></div>
+                    
+             
+
+             </div>
+
+         </div>
+         </div>
+      
+
+
+               
+     <div class="container">
+                  
+
+ 
+	
+<section class="box video-section    ">
+ 
+         
+            <div class="title  ">
+
+
+        <a href="/" title="أهم الأخبار"  >
+
+             <span class="icon-cont">
+				<svg class="icon">
+					<use xlink:href="/themes/alshora/assets/images/icons.svg?#solar--round-double-alt-arrow-left-broken"></use>
+				</svg>
+			</span>
+
+            <h2>  
+                 
+                
+                أهم الأخبار </h2>
+             
+            
+        </a>
+  
+        
+
+
+   
+    </div>
+   
+    <div class="cont">
+
+           <div class="swiper swiper-video ">
+        <div class="swiper-wrapper">
+
+
+            
+
+            <div class="swiper-slide">
+                    <article class="card txt-bg">
+            <a href="/2012638">
+                <div class="img-cont">
+
+              
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/122.webp"
+                        width="800" height="450" 
+                        alt="الرئيس السيسي " />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+
+                        <span>
+                      
+                            الرئيس السيسي يوفد اللواء محمد توفيق للتعزية في وفاة الفنان محمد منير   
+
+                            </span>
+                    </h3>
+
+       
+
+                </div>
+            </a>
+        </article>
+            </div>
+
+
+
+
+
+             
+            
+
+            <div class="swiper-slide">
+                    <article class="card txt-bg">
+            <a href="/2012632">
+                <div class="img-cont">
+
+              
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/332.webp"
+                        width="800" height="450" 
+                        alt="جانب من اللقاء" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+
+                        <span>
+                      
+                            وزير الدفاع يشهد تنفيذ مشروع مراكز القيادة التخصصي للهيئة الهندسية للقوات المسلحة (شرف – 4)   
+
+                            </span>
+                    </h3>
+
+       
+
+                </div>
+            </a>
+        </article>
+            </div>
+
+
+
+
+
+             
+            
+
+            <div class="swiper-slide">
+                    <article class="card txt-bg">
+            <a href="/2012624">
+                <div class="img-cont">
+
+              
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/324.webp"
+                        width="800" height="450" 
+                        alt="جانب من الاستقبال" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+
+                        <span>
+                      
+                            ولي عهد البحرين ورئيس الوزراء يترأسان اجتماعا موسعا بحضور عدد من الوزراء   
+
+                            </span>
+                    </h3>
+
+       
+
+                </div>
+            </a>
+        </article>
+            </div>
+
+
+
+
+
+             
+            
+
+            <div class="swiper-slide">
+                    <article class="card txt-bg">
+            <a href="/2012622">
+                <div class="img-cont">
+
+              
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/322.webp"
+                        width="800" height="450" 
+                        alt="خلال الزيارة" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+
+                        <span>
+                      
+                            مراسم استقبال رسمية لرئيس الوزراء في قصر القضيبية بالمنامة قبل لقاء ولي عهد البحرين   
+
+                            </span>
+                    </h3>
+
+       
+
+                </div>
+            </a>
+        </article>
+            </div>
+
+
+
+
+
+             
+            
+
+            <div class="swiper-slide">
+                    <article class="card txt-bg">
+            <a href="/2012619">
+                <div class="img-cont">
+
+              
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/321.webp"
+                        width="800" height="450" 
+                        alt="القطارين" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+
+                        <span>
+                      
+                            أول بيان من السكة الحديدية حول تصادم قطارين بمحطة الطويلة بالدقهلية   
+
+                            </span>
+                    </h3>
+
+       
+
+                </div>
+            </a>
+        </article>
+            </div>
+
+
+
+
+
+             
+            
+
+             
+
+                  
+
+
+
+        </div>
+
+
+   
+        </div>
+ 
+
+         
+
+
+        <div style="text-align:center;">
+    <div class="slider-controls">
+        <div class="slider-nav">
+            <div class="v-prv">
+                <svg class="icon">
+                    <use xlink:href="/themes/alshora/assets/images/icons.svg?#arrow-right-line"></use>
+                </svg>
+            </div>
+        </div>
+
+        <div class="swiper-pagination v-pagination"></div>
+
+        <div class="slider-nav">
+            <div class="v-nxt">
+                <svg class="icon">
+                  <use xlink:href="/themes/alshora/assets/images/icons.svg?#arrow-left-line"></use>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+</div>
+    </div>
+
+
+   
+</section>
+
+       
+
+               
+
+
+<section class="box  n1  " ord="id=105&top=7">
+    <div class="title">
+
+
+        <a href="/category/105" title="أخبار مصر">
+            <span class="icon-cont">
+				<svg class="icon">
+					<use xlink:href="/themes/alshora/assets/images/icons.svg?#solar--round-double-alt-arrow-left-broken"></use>
+				</svg>
+			</span>
+            <h2>أخبار مصر </h2>
+
+        </a>
+         <a href="/category/105"   class="more" title="أخبار مصر">
+                   
+                   المزيد<svg class="icon">
+<use xlink:href="/themes/alshora/assets/images/icons.svg?#arrow-left-line"></use>
+</svg></a>
+
+    </div>
+    <div class="cont">
+        <div class="row">
+        
+
+        <div class="col-lg-6">
+        <div class="card txt-bg">
+            <a href="/2012625">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/325.webp"               width="800" height="450" 
+                        alt="الدكتور نصر فريد واصل " />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         <span>
+                             هيئة قضايا الدولة تنعى الدكتور نصر فريد واصل مفتي الجمهورية الأسبق   
+                             </span>
+                    </h3>
+
+                   
+                   
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+             <div class="col-lg-6">
+             <div class="row">
+        
+
+        <div class="col-lg-12">
+        <div class="card li ">
+            <a href="/2012616">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/317.webp"               width="800" height="450" 
+                        alt="القطارين" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         
+                            تصادم قطارين بمحطة «الطويلة» للسكة الحديد بالدقهلية   
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+        <div class="col-lg-12">
+        <div class="card li ">
+            <a href="/2012615">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/316.webp"               width="800" height="450" 
+                        alt="خلال تقديم واجب العزاء" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         
+                            بتكليف من فخامة الرئيس عبد الفتاح السيسي، رئيس الجمهورية "وزير النقل يقدم واجب العزاء لأسرة الشهيد حسن محمد حسن بمحافظة قنا   
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+        <div class="col-lg-12">
+        <div class="card li ">
+            <a href="/2012613">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/314.webp"               width="800" height="450" 
+                        alt="ارشيفية " />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         
+                            الأرصاد تحذر من طقس الأحد.. شبورة مائية وأمطار ورياح   
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+        </div>
+        </div>
+        </div>
+    </div>
+
+ 
+</section>
+ 
+
+         
+                 
+
+<div class="box wide-topread ">
+
+
+    <div class="title">
+        <span class="icon-cont">
+				<svg class="icon">
+					<use xlink:href="/themes/alshora/assets/images/icons.svg?#solar--round-double-alt-arrow-left-broken"></use>
+				</svg>
+			</span>
+             <h2>   الاكثر قراءة</h2> 
+      
+    </div>
+            
+        
+                  
+                  <div class="cont">
+                  <div class="row">
+                     
+                     
+
+    <div class="col-12 col-sm-6 col-lg-6">
+
+                     <div class="card li lg    ">
+                        <a href="/2012638">
+
+                            <div class="icon-cont">1</div>
+                           <div class="img-cont">
+                              <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/122.webp" alt="" />
+                           </div>
+                      
+                              <div class="card-body">
+                              
+                                 
+                                 <h3>   الرئيس السيسي يوفد اللواء محمد توفيق للتعزية في وفاة الفنان محمد منير
+                                 </h3>
+                              </div>
+                      
+                        </a>
+                     </div>
+                     </div>
+
+
+    <div class="col-12 col-sm-6 col-lg-6">
+
+                     <div class="card li lg    ">
+                        <a href="/2012635">
+
+                            <div class="icon-cont">2</div>
+                           <div class="img-cont">
+                              <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/21/7/800x450o/695.webp" alt="" />
+                           </div>
+                      
+                              <div class="card-body">
+                              
+                                 
+                                 <h3>   الداخلية تكشف تفاصيل قضية غسل 130 مليون جنيه
+                                 </h3>
+                              </div>
+                      
+                        </a>
+                     </div>
+                     </div>
+
+
+    <div class="col-12 col-sm-6 col-lg-6">
+
+                     <div class="card li lg    ">
+                        <a href="/2012630">
+
+                            <div class="icon-cont">3</div>
+                           <div class="img-cont">
+                              <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/330.webp" alt="" />
+                           </div>
+                      
+                              <div class="card-body">
+                              
+                                 
+                                 <h3>   غدا.. ملتقى الهناجر الثقافي يناقش «القوة الناعمة ودورها في الوعي»
+                                 </h3>
+                              </div>
+                      
+                        </a>
+                     </div>
+                     </div>
+
+
+    <div class="col-12 col-sm-6 col-lg-6">
+
+                     <div class="card li lg    ">
+                        <a href="/2012636">
+
+                            <div class="icon-cont">4</div>
+                           <div class="img-cont">
+                              <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/334.webp" alt="" />
+                           </div>
+                      
+                              <div class="card-body">
+                              
+                                 
+                                 <h3>   بعد القاهرة كابول ومناعة يوسف سامح يشارك كندة علوش مسلسلها لا تسقط بالتقادم
+                                 </h3>
+                              </div>
+                      
+                        </a>
+                     </div>
+                     </div>
+
+
+    <div class="col-12 col-sm-6 col-lg-6">
+
+                     <div class="card li lg    ">
+                        <a href="/2012633">
+
+                            <div class="icon-cont">5</div>
+                           <div class="img-cont">
+                              <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/178.webp" alt="" />
+                           </div>
+                      
+                              <div class="card-body">
+                              
+                                 
+                                 <h3>   أتربة ورياح شديدة تتقدم للقاهرة.. الأرصاد تحذر من طقس الساعات المقبلة
+                                 </h3>
+                              </div>
+                      
+                        </a>
+                     </div>
+                     </div>
+
+
+    <div class="col-12 col-sm-6 col-lg-6">
+
+                     <div class="card li lg    ">
+                        <a href="/2012632">
+
+                            <div class="icon-cont">6</div>
+                           <div class="img-cont">
+                              <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/332.webp" alt="" />
+                           </div>
+                      
+                              <div class="card-body">
+                              
+                                 
+                                 <h3>   وزير الدفاع يشهد تنفيذ مشروع مراكز القيادة التخصصي للهيئة الهندسية للقوات المسلحة (شرف – 4)
+                                 </h3>
+                              </div>
+                      
+                        </a>
+                     </div>
+                     </div>
+
+                     
+                        
+                       
+                     
+                     
+                  </div>
+                  </div>
+                  
+                  
+                  
+                
+            
+            
+         </div>
+
+         
+          
+
+
+<section class="box  n3  " ord="id=111&top=5">
+    <div class="title">
+
+
+        <a href="/category/111" title="الرياضة">
+               <span class="icon-cont">
+				<svg class="icon">
+					<use xlink:href="/themes/alshora/assets/images/icons.svg?#solar--round-double-alt-arrow-left-broken"></use>
+				</svg>
+			</span>
+            <h2>الرياضة </h2>
+
+        </a>
+           <a href="/category/111"   class="more" title="الرياضة">
+                   
+                   المزيد<svg class="icon">
+<use xlink:href="/themes/alshora/assets/images/icons.svg?#arrow-left-line"></use>
+</svg></a>
+
+    </div>
+    <div class="cont">
+        <div class="row">
+        
+
+        <div class="col-12 col-lg-6">
+        <div class="card  txt-bg ">
+            <a href="/2012629">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/329.webp"               width="800" height="450" 
+                        alt="على ماهر وحمزة عبد الكريم" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                        <span>
+                         
+                            علي ماهر يلتقي حمزة عبد الكريم بمقر اتحاد الكرة  
+                            </span>
+                    </h3>
+
+                   
+                    
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+        <div class="col-lg-6 col-md-6">
+        <div class="card txt-bg">
+            <a href="/2012620">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/21/8/800x450o/658.webp"               width="800" height="450" 
+                        alt="امام عاشور" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+
+                        <span>
+                         
+                            الأهلى ينفى التفاوض مع التعاون السعودى لإعارة إمام عاشور ويحسم مصير اللاعب   
+                            </span>
+                    </h3>
+
+                   
+                    
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+        <div class="col-lg-4 col-md-6">
+        <div class="card txt-bg ">
+            <a href="/2012610">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/311.webp"               width="800" height="450" 
+                        alt="الاهلي" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         <span> 
+                            حرمان الأهلى من المشاركة في السوبر عاما وتغريمه مليون جنيه بعد الاعتذار   
+                             </span>
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+        <div class="col-lg-4 col-md-6">
+        <div class="card txt-bg ">
+            <a href="/2012609">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/310.webp"               width="800" height="450" 
+                        alt="البيان" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         <span> 
+                            الأهلي يعتذر رسميا عن عدم المشاركة في بطولة السوبر المصري   
+                             </span>
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+        <div class="col-lg-4 col-md-6">
+        <div class="card txt-bg ">
+            <a href="/2012605">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/21/8/800x450o/772.webp"               width="800" height="450" 
+                        alt="ياسر ابراهيم" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         <span> 
+                            إيقاف ياسر إبراهيم وبسام ورضوان 3 مباريات..ومنع معتمد جمال من مرافقة الزمالك   
+                             </span>
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+        </div>
+    </div>
+ 
+</section>
+ 
+                
+
+
+<section class="box  n5  " ord="id=107&top=3">
+    <div class="title">
+
+
+        <a href="/category/107" title="حوادث">
+               <span class="icon-cont">
+				<svg class="icon">
+					<use xlink:href="/themes/alshora/assets/images/icons.svg?#solar--round-double-alt-arrow-left-broken"></use>
+				</svg>
+			</span>
+            <h2>حوادث </h2>
+
+        </a>
+           <a href="/category/107"   class="more" title="حوادث">
+                   
+                   المزيد<svg class="icon">
+<use xlink:href="/themes/alshora/assets/images/icons.svg?#arrow-left-line"></use>
+</svg></a>
+
+    </div>
+    <div class="cont">
+        <div class="row">
+        
+
+        <div class="col-lg-4 col-md-6">
+        <div class="card txt-bg  ">
+            <a href="/2012635">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/21/7/800x450o/695.webp"               width="800" height="450" 
+                        alt="ارشيفية" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                        <span>
+                         
+                            الداخلية تكشف تفاصيل قضية غسل 130 مليون جنيه   
+
+                             </span>
+                    </h3>
+
+                   
+                    
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+      	<div class="col-lg-4 col-md-6">
+
+        <div class="card txt-bg ">
+            <a href="/2012631">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/331.webp"               width="800" height="450" 
+                        alt="المتهمين" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                        <span>
+                         
+                            ضبط طن مخدرات بـ126 مليون جنيه ومصرع 4 عناصر شديدة الخطورة   
+
+                            </span>
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+      	<div class="col-lg-4 col-md-6">
+
+        <div class="card txt-bg ">
+            <a href="/2012626">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/326.webp"               width="800" height="450" 
+                        alt="سلمى الشماع" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                        <span>
+                         
+                            تأجيل استئناف أسرة حبيبة الشماع على تعويض «أوبر» الـ10 ملايين جنيه لـ20 فبراير   
+
+                            </span>
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+        </div>
+    </div>
+
+ 
+</section>
+ 
+        
+                        
+
+
+<section class="box  n1  " ord="id=112&top=7">
+    <div class="title">
+
+
+        <a href="/category/112" title="فن">
+            <span class="icon-cont">
+				<svg class="icon">
+					<use xlink:href="/themes/alshora/assets/images/icons.svg?#solar--round-double-alt-arrow-left-broken"></use>
+				</svg>
+			</span>
+            <h2>فن </h2>
+
+        </a>
+         <a href="/category/112"   class="more" title="فن">
+                   
+                   المزيد<svg class="icon">
+<use xlink:href="/themes/alshora/assets/images/icons.svg?#arrow-left-line"></use>
+</svg></a>
+
+    </div>
+    <div class="cont">
+        <div class="row">
+        
+
+        <div class="col-lg-6">
+        <div class="card txt-bg">
+            <a href="/2012636">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/334.webp"               width="800" height="450" 
+                        alt=" يوسف سامح " />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         <span>
+                            بعد القاهرة كابول ومناعة يوسف سامح يشارك كندة علوش مسلسلها لا تسقط بالتقادم   
+                             </span>
+                    </h3>
+
+                   
+                   
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+             <div class="col-lg-6">
+             <div class="row">
+        
+
+        <div class="col-lg-12">
+        <div class="card li ">
+            <a href="/2012634">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/333.webp"               width="800" height="450" 
+                        alt="ناهد السباعي" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         
+                            ناهد السباعي  تثير  مخاوف الجمهور في دورها في فوبيا   
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+        <div class="col-lg-12">
+        <div class="card li ">
+            <a href="/2012630">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/330.webp"               width="800" height="450" 
+                        alt="بوستر " />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         
+                            غدا.. ملتقى الهناجر الثقافي يناقش «القوة الناعمة ودورها في الوعي»   
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+        <div class="col-lg-12">
+        <div class="card li ">
+            <a href="/2012611">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/312.webp"               width="800" height="450" 
+                        alt="راندا البحيري " />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         
+                            بعد تكريمها بالملتقى الإعلامي العربي للشباب بجامعة الدول العربي .. راندا البحيري تخطف الاهتمام بجلسة تصوير جديدة استعدادًا للكريسماس   
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+        </div>
+        </div>
+        </div>
+    </div>
+
+ 
+</section>
+ 
+
+          
+
+
+<section class="box  n4  " ord="id=108&top=4">
+    <div class="title">
+
+
+        <a href="/category/108" title="ملفات وتحقيقات">
+
+              <span class="icon-cont">
+				<svg class="icon">
+					<use xlink:href="/themes/alshora/assets/images/icons.svg?#solar--round-double-alt-arrow-left-broken"></use>
+				</svg>
+			</span>
+            <h2>ملفات وتحقيقات </h2>
+
+        </a>
+
+            <a href="/category/108"   class="more" title="ملفات وتحقيقات">
+                   
+                   المزيد<svg class="icon">
+<use xlink:href="/themes/alshora/assets/images/icons.svg?#arrow-left-line"></use>
+</svg></a>
+    </div>
+    <div class="cont">
+        <div class="row">
+        
+
+        <div class="col-lg-6 col-md-12">
+        <div class="card  li lg  ">
+            <a href="/2010216">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/1/800x450o/817.webp"               width="800" height="450" 
+                        alt="" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         
+                            جمعية طيبة بالشروق.. «صرخة مئات الأسر.. في مواجهة قرارات الإزالة».. من يحمي حقوق المواطنين بعد سداد الملايين وتقديم ملفات التصالح والتقنين؟   
+                    </h3>
+
+                   
+                    
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+      	<div class="col-lg-6 col-md-6">
+
+        <div class="card  li lg ">
+            <a href="/2010168">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/1/800x450o/733.webp"               width="800" height="450" 
+                        alt="القياديان في الجماعة الإرهابية محمود حسين وصلاح عبد الحق" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         
+                            انقسامات الإخوان تفضح صراع المصالح.. 3 جبهات تتنازع قيادة التنظيم   
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+      	<div class="col-lg-6 col-md-6">
+
+        <div class="card  li lg ">
+            <a href="/2009952">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/1/800x450o/453.webp"               width="800" height="450" 
+                        alt="MUST.. ذهبية التميز وصناعة المستقبل
+" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         
+                            جامعة مصر للعلوم والتكنولوجيا تتصدر الجامعات الخاصة وتحصد الفئة الذهبية في مسابقة أفضل جامعة بالأنشطة الطلابية لعام 2025/2026   
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+      	<div class="col-lg-6 col-md-6">
+
+        <div class="card  li lg ">
+            <a href="/2009723">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/1/800x450o/151.webp"               width="800" height="450" 
+                        alt="" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                         
+                            إنجاز عالمي يضعها في صدارة المشهد.. جامعة مصر للعلوم والتكنولوجيا تقتحم تصنيف «التايمز» 2027 وتؤكد ريادتها الأكاديمية   
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+        </div>
+    </div>
+
+
+  
+</section>
+ 
+          
+
+
+<section class="box  n5  " ord="id=110&top=3">
+    <div class="title">
+
+
+        <a href="/category/110" title="اقتصاد">
+               <span class="icon-cont">
+				<svg class="icon">
+					<use xlink:href="/themes/alshora/assets/images/icons.svg?#solar--round-double-alt-arrow-left-broken"></use>
+				</svg>
+			</span>
+            <h2>اقتصاد </h2>
+
+        </a>
+           <a href="/category/110"   class="more" title="اقتصاد">
+                   
+                   المزيد<svg class="icon">
+<use xlink:href="/themes/alshora/assets/images/icons.svg?#arrow-left-line"></use>
+</svg></a>
+
+    </div>
+    <div class="cont">
+        <div class="row">
+        
+
+        <div class="col-lg-4 col-md-6">
+        <div class="card txt-bg  ">
+            <a href="/2012599">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/0/800x450o/375.webp"               width="800" height="450" 
+                        alt="سبائك " />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                        <span>
+                         
+                            أسعار سبائك الذهب بمنتصف تعاملات اليوم في مصر   
+
+                             </span>
+                    </h3>
+
+                   
+                    
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+      	<div class="col-lg-4 col-md-6">
+
+        <div class="card txt-bg ">
+            <a href="/2012598">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/289.webp"               width="800" height="450" 
+                        alt="اراضي الاسكان" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                        <span>
+                         
+                            الإسكان: بدء تسليم قطع أراضي بيت الوطن بالمرحلة العاشرة وتكملتها بمدينة 15 مايو   
+
+                            </span>
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+      	<div class="col-lg-4 col-md-6">
+
+        <div class="card txt-bg ">
+            <a href="/2012566">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/249.webp"               width="800" height="450" 
+                        alt="متحف مكسيم.. روائع السيارات الكلاسيكية" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                        <span>
+                         
+                            بالصور.. «مكسيم للاستثمار» تستعد لافتتاح أول متحف متخصص للسيارات الكلاسيكية في مصر.. السبت المقبل   
+
+                            </span>
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+        </div>
+    </div>
+
+ 
+</section>
+ 
+
+
+         
+
+ 
+         
+
+
+<div class="box  ">
+            <div class="title center">
+               
+               <a  href="/category/1129" title="مقالات">
+                     <span class="icon-cont">
+				<svg class="icon">
+					<use xlink:href="/themes/alshora/assets/images/icons.svg?#solar--round-double-alt-arrow-left-broken"></use>
+				</svg>
+			</span>
+                  <h2>   مقالات </h2>
+                </a>
+               <a class="more" href="/category/1129"  title="مقالات">  
+
+  المزيد 
+
+    <svg class="icon">
+<use xlink:href="/themes/alshora/assets/images/icons.svg?#arrow-left-line"></use>
+</svg>
+</a>
+            </div>
+            
+            <div class="cont">
+          
+                <div class="row">
+                
+                        <div class="col-xl-4  col-md-6  ">
+                        <div class="card article">
+                                     <a href="/2008235">
+                                    <div class="img-cont author-img-cont">
+                                      <img  class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/files/0/0/400x400o/3.jpg?v=8df2d8a717c1fa3" alt="" title=""> 
+                                    </div>
+                                
+
+                                    <div class="card-body">
+                               
+                                         <p class="author">   </p>   
+                                       
+                                        <h3> د. أمنية محسن تكتب...في اليوم العالمي للمسنين.. آمال وطموحات تتجاوز حدود الاحتفال إلى بناء مستقبل أكثر إنصافًا للشيخوخة  </h3>
+                                </div>
+                                                </a>
+                        </div>
+                        </div>
+
+ 
+                
+
+                 </div>
+ 
+</div>
+     
+ 
+</div>
+
+
+ 
+  
+            
+
+
+              
+
+
+<section class="box  n5  " ord="id=122&top=3">
+    <div class="title">
+
+
+        <a href="/category/122" title="منوعات ومجتمع">
+               <span class="icon-cont">
+				<svg class="icon">
+					<use xlink:href="/themes/alshora/assets/images/icons.svg?#solar--round-double-alt-arrow-left-broken"></use>
+				</svg>
+			</span>
+            <h2>منوعات ومجتمع </h2>
+
+        </a>
+           <a href="/category/122"   class="more" title="منوعات ومجتمع">
+                   
+                   المزيد<svg class="icon">
+<use xlink:href="/themes/alshora/assets/images/icons.svg?#arrow-left-line"></use>
+</svg></a>
+
+    </div>
+    <div class="cont">
+        <div class="row">
+        
+
+        <div class="col-lg-4 col-md-6">
+        <div class="card txt-bg  ">
+            <a href="/2012633">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/178.webp"               width="800" height="450" 
+                        alt="ارشيفية" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                        <span>
+                         
+                            أتربة ورياح شديدة تتقدم للقاهرة.. الأرصاد تحذر من طقس الساعات المقبلة   
+
+                             </span>
+                    </h3>
+
+                   
+                    
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+      	<div class="col-lg-4 col-md-6">
+
+        <div class="card txt-bg ">
+            <a href="/2012627">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/327.webp"               width="800" height="450" 
+                        alt="سكينة فؤاد" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                        <span>
+                         
+                            سكينة فؤاد رئيسًا فخريًّا " لـــ كتاب مصر" لعام 2027   
+
+                            </span>
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+
+      	<div class="col-lg-4 col-md-6">
+
+        <div class="card txt-bg ">
+            <a href="/2012607">
+                <div class="img-cont">
+                    <img class="lazyload" src="/themes/alshora/assets/images/no.jpg" data-src="//cdn.alshouranews.com/UploadCache/libfiles/22/4/800x450o/308.webp"               width="800" height="450" 
+                        alt="محمد ابو النصر" />
+
+                </div>
+
+                <div class="card-body">
+                  
+                    <h3>
+                        <span>
+                         
+                            النائب محمد أبو النصر: برنامج التحول الاقتصادي خطوة مهمة لإعادة هيكلة الاقتصاد ونجاحه يبدأ من زيادة الإنتاج وينعكس على تحسين معيشية المواطنين   
+
+                            </span>
+                    </h3>
+
+                   
+                  
+
+                </div>
+            </a>
+        </div>
+        </div>
+        
+        </div>
+    </div>
+
+ 
+</section>
+ 
+         </div>
+
+
+       
+  
+
+ </main>
+ 
+     
+ 
+ <script  >
+ 
+
+     var thumbs = new Swiper(".swiper-thumb", {
+         slidesPerView: 'auto',
+         loop: true,
+         freeMode: true,
+         watchSlidesProgress: true,
+         spaceBetween: 4,
+
+         navigation: {
+             nextEl: ".swiper-button-next",
+             prevEl: ".swiper-button-prev",
+         },
+
+     });
+     var topstory = new Swiper(".swiper-topstory", {
+
+         loop: true,
+         watchSlidesProgress: true,
+
+         grabCursor: true,
+         centeredSlides: false,
+         //slidesPerView:1,
+         pagination: {
+             el: '.ts-pagination',
+             clickable: true
+         },
+         navigation: {
+             nextEl: '.ts-nxt',
+             prevEl: '.ts-prv'
+         },
+
+         autoplay: {
+             delay: 3500,
+             disableOnInteraction: false
+         },
+         coverflowEffect: {
+             rotate: 50,
+             stretch: 80,
+             depth: 200,
+             modifier: 1,
+             slideShadows: false,
+         },
+
+         thumbs: {
+             swiper: thumbs,
+         },
+
+     });
+
+
+     const video = new Swiper('.swiper-video', {
+         loop: true,
+         watchSlidesProgress: true,
+         //    effect: 'coverflow',
+         grabCursor: true,
+         centeredSlides: true,
+         slidesPerView: 1,
+         pagination: {
+             el: '.v-pagination',
+             clickable: true
+         },
+         navigation: {
+             nextEl: '.v-nxt',
+             prevEl: '.v-prv'
+         },
+         autoplay: {
+             delay: 3500,
+             disableOnInteraction: false
+         },
+         coverflowEffect: {
+             rotate: 50,
+             stretch: 80,
+             depth: 200,
+             modifier: 1,
+             slideShadows: false,
+         },
+
+         breakpoints: {
+             768: {
+                 slidesPerView: 2,
+                 spaceBetween: 20,
+             },
+             992: {
+                 slidesPerView: 3,
+                 spaceBetween: 20,
+             }
+         }
+     });
+
+ </script>
+
+  
+
+    
+
+  
+
+
+   
+   
+    
+
+
+
+
+    <!--end main--->
+
+    
+   
+     
+
+
+
+
+ 
+        
+
+ <footer>
+     <div class="container">
+           
+    
+         <div class="top">
+               <div class="container" style="    display: inherit;
+    flex-direction: inherit;
+    gap: 20px;
+    justify-content: inherit;
+    align-items: inherit;">
+                      <div class="logo-area">
+                <a href="/" class="logo" title="sitename"><img   src="/themes/alshora/assets/images/logo-2.png" alt="الشورى"
+                        width="218" height="40" loading="lazy"></a>
+
+                           </div>
+                       
+                              
+           
+ 
+           <div class="social">
+                <a class="fb"  href="https://www.facebook.com/ShouraNews" target="_blank" rel="noreferrer noopener nofollow"
+                    title="  تابع    علي فيسبوك">
+                    <span class="sr-only">facebook</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#facebook"></use>
+                    </svg>
+
+
+                </a>
+                <a  class="x" href="https://twitter.com/ShouraNews" target="_blank" rel="noreferrer noopener nofollow"
+                    title="تابع    علي تويتر"><span class="sr-only">twitter</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg?#twitter-x"></use>
+                    </svg>
+                </a>
+                <a class="yt"   href="https://youtube.com/@shouranews?feature" target="_blank" rel="noreferrer noopener nofollow"
+                    title="قناة    علي يوتيوب"><span class="sr-only">youtube</span>
+
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#youtube"></use>
+                    </svg></a>
+                <a  class="ig"  href="https://www.instagram.com/alshoura_news" target="_blank" rel="noreferrer noopener nofollow"
+                    title="تابع    علي انستاجرام"><span class="sr-only">instagram</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#instagram"></use>
+                    </svg></a>
+                      <a  class="nbd"  href="https://nabd.com/source/1453-7f6f3b/%D8%B5%D8%AD%D9%8A%D9%81%D8%A9+%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89 " style="padding:0" target="_blank" rel="noreferrer noopener nofollow"
+                    title="nabd"><span class="sr-only"> nabd</span>
+                          <img src="https://nabd.com/assets/img/og.jpg" style="border-radius:50%; width: 100%; height: 100%; " loading="lazy" />
+                    </a>
+                          <a class="wa" href="https://whatsapp.com/channel/0029Vap1z6R8Pgs8zGLnFz0T" target="_blank" rel="noreferrer noopener   nofollow" title="whatsapp  ">
+                              <span class="sr-only">whatsapp</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#whatsapp"></use>
+                    </svg>
+                            </a> 
+               
+               <a class="tt" href="https://www.tiktok.com/@alshoura_egypt" target="_blank" rel="noreferrer noopener   nofollow" title="tiktok  ">
+                              <span class="sr-only">tiktok</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#tiktok"></use>
+                    </svg>
+                            </a>   <a class="tg" href="https://t.me/ELSHOURAEgypt" target="_blank" rel="noreferrer noopener   nofollow" title="telegram  ">
+                              <span class="sr-only">telegram</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#telegram"></use>
+                    </svg>
+                            </a>
+               
+               <a class="in" href="https://www.linkedin.com/in/%D8%AC%D8%B1%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89-elshoura-news-7729742a6/" target="_blank" 
+                                rel="noreferrer noopener   nofollow" title="linkedin  ">
+                              <span class="sr-only">linkedin</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#linkedin"></use>
+                    </svg>
+                            </a>     
+               <a class="yt" href="https://www.pinterest.com/shouranews/" target="_blank" 
+                                rel="noreferrer noopener   nofollow" title="pinterest  ">
+                              <span class="sr-only">pinterest</span>
+                          
+ <svg xmlns="http://www.w3.org/2000/svg" width="384" height="512" viewBox="0 0 384 512">
+	<path fill="currentColor" d="M204 6.5C101.4 6.5 0 74.9 0 185.6C0 256 39.6 296 63.6 296c9.9 0 15.6-27.6 15.6-35.4c0-9.3-23.7-29.1-23.7-67.8c0-80.4 61.2-137.4 140.4-137.4c68.1 0 118.5 38.7 118.5 109.8c0 53.1-21.3 152.7-90.3 152.7c-24.9 0-46.2-18-46.2-43.8c0-37.8 26.4-74.4 26.4-113.4c0-66.2-93.9-54.2-93.9 25.8c0 16.8 2.1 35.4 9.6 50.7c-13.8 59.4-42 147.9-42 209.1c0 18.9 2.7 37.5 4.5 56.4c3.4 3.8 1.7 3.4 6.9 1.5c50.4-69 48.6-82.5 71.4-172.8c12.3 23.4 44.1 36 69.3 36c106.2 0 153.9-103.5 153.9-196.8C384 71.3 298.2 6.5 204 6.5" />
+</svg>
+                            </a>
+             
+            </div>
+                     
+           
+         </div>
+         </div>
+
+           <div class="container">
+            
+
+        
+            <ul class="nav ">
+                <li class="nav-item">
+                            <a class="nav-link" href="/">
+                                الرئيسية
+                            </a>
+                        </li>
+                  
+                        <li class="nav-item  c105">
+                            <a class="nav-link" href="/category/105">أخبار مصر</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c107">
+                            <a class="nav-link" href="/category/107">حوادث</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c108">
+                            <a class="nav-link" href="/category/108">ملفات وتحقيقات</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c111">
+                            <a class="nav-link" href="/category/111">الرياضة</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c112">
+                            <a class="nav-link" href="/category/112">فن</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c109">
+                            <a class="nav-link" href="/category/109">محافظات</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c110">
+                            <a class="nav-link" href="/category/110">اقتصاد</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c115">
+                            <a class="nav-link" href="/category/115">شئون العالم</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c122">
+                            <a class="nav-link" href="/category/122">منوعات ومجتمع</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c116">
+                            <a class="nav-link" href="/category/116">فيديو و توك شو</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c1109">
+                            <a class="nav-link" href="/category/1109">العدد الورقي</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c1128">
+                            <a class="nav-link" href="/category/1128">محمد فودة</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c1127">
+                            <a class="nav-link" href="/category/1127">محمود الشـويخ</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c1129">
+                            <a class="nav-link" href="/category/1129">مقالات</a>
+                        </li>
+                   
+                        
+
+
+                </ul>
+           <div class="btm">
+        <div class="right">
+        <ul class="nav">
+        
+            <li class="nav-item"> <a class="nav-link" href="/2000478" title="من نحن">من نحن</a>   </li>
+            <li class="nav-item"> <a class="nav-link"  href="/2000477" title="سياسة الخصوصية">سياسة الخصوصية</a>   </li>
+            <li class="nav-item"> <a class="nav-link"  href="/2000479" title="اتصل بنا">اتصل بنا </a>   </li>
+        </ul>
+
+          
+        <div class=" copy">
+            ©2024 alshouranews.com All Rights Reserved.  
+             
+        </div>
+</div>
+
+          <a class="powered" href="https://synceg.com" title="sync solutions" target="_blank" rel="noreferrer noopener">
+                <span>Powered by</span>
+                <img  src="/themes/alshora/assets/images/sync.svg"    alt="sync solutions">
+          </a>
+
+            </div>
+ 
+
+     </div>
+ </footer>
+ 
+
+
+        
+<aside data-pushbar-id="right" data-pushbar-direction="right">
+ <div class="title">
+		<a href="/" title="الشورى">
+			<img src="/themes/alshora/assets/images/logo.svg" width="100" alt="الشورى" loading="lazy" />
+		</a>
+		<span data-pushbar-close class="close push_right"> 
+            <svg class="icon">
+                    <use xlink:href="/themes/alshora/assets/images/icons.svg#close"></use>
+                </svg>
+		</span>
+	</div>
+	<a class="btn-pdf" href="/2006534" title="الشوري  اعـلن مـعنا" rel="noopener nofollo"  >
+						<img src="/advertise.webp?r=1" alt=" الشوري  اعـلن مـعنا">
+	 
+					</a>
+
+    <a class="btn-pdf" href="#" title="الشوري  PDF " rel="noopener nofollo" data-pushbar-target="left">
+						<img src="/themes/alshora/assets/images/logo-pdf.png?r=1" alt=" الشوري  PDF">
+	
+						<svg class="icon">
+							<use xlink:href="/themes/alshora/assets/images/icons.svg?#twemoji--newspaper" />
+						</svg>
+					</a>
+                  
+
+        
+            <ul class="nav ">
+                <li class="nav-item">
+                            <a class="nav-link" href="/">
+                                الرئيسية
+                            </a>
+                        </li>
+                  
+                        <li class="nav-item  c105">
+                            <a class="nav-link" href="/category/105">أخبار مصر</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c107">
+                            <a class="nav-link" href="/category/107">حوادث</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c108">
+                            <a class="nav-link" href="/category/108">ملفات وتحقيقات</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c111">
+                            <a class="nav-link" href="/category/111">الرياضة</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c112">
+                            <a class="nav-link" href="/category/112">فن</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c109">
+                            <a class="nav-link" href="/category/109">محافظات</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c110">
+                            <a class="nav-link" href="/category/110">اقتصاد</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c115">
+                            <a class="nav-link" href="/category/115">شئون العالم</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c122">
+                            <a class="nav-link" href="/category/122">منوعات ومجتمع</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c116">
+                            <a class="nav-link" href="/category/116">فيديو و توك شو</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c1109">
+                            <a class="nav-link" href="/category/1109">العدد الورقي</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c1128">
+                            <a class="nav-link" href="/category/1128">محمد فودة</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c1127">
+                            <a class="nav-link" href="/category/1127">محمود الشـويخ</a>
+                        </li>
+                   
+                        
+                        <li class="nav-item  c1129">
+                            <a class="nav-link" href="/category/1129">مقالات</a>
+                        </li>
+                   
+                        
+
+
+                </ul>
+
+
+		
+           
+ 
+           <div class="social">
+                <a class="fb"  href="https://www.facebook.com/ShouraNews" target="_blank" rel="noreferrer noopener nofollow"
+                    title="  تابع    علي فيسبوك">
+                    <span class="sr-only">facebook</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#facebook"></use>
+                    </svg>
+
+
+                </a>
+                <a  class="x" href="https://twitter.com/ShouraNews" target="_blank" rel="noreferrer noopener nofollow"
+                    title="تابع    علي تويتر"><span class="sr-only">twitter</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg?#twitter-x"></use>
+                    </svg>
+                </a>
+                <a class="yt"   href="https://youtube.com/@shouranews?feature" target="_blank" rel="noreferrer noopener nofollow"
+                    title="قناة    علي يوتيوب"><span class="sr-only">youtube</span>
+
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#youtube"></use>
+                    </svg></a>
+                <a  class="ig"  href="https://www.instagram.com/alshoura_news" target="_blank" rel="noreferrer noopener nofollow"
+                    title="تابع    علي انستاجرام"><span class="sr-only">instagram</span>
+                    <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#instagram"></use>
+                    </svg></a>
+                      <a  class="nbd"  href="https://nabd.com/source/1453-7f6f3b/%D8%B5%D8%AD%D9%8A%D9%81%D8%A9+%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89 " style="padding:0" target="_blank" rel="noreferrer noopener nofollow"
+                    title="nabd"><span class="sr-only"> nabd</span>
+                          <img src="https://nabd.com/assets/img/og.jpg" style="border-radius:50%; width: 100%; height: 100%; " loading="lazy" />
+                    </a>
+                          <a class="wa" href="https://whatsapp.com/channel/0029Vap1z6R8Pgs8zGLnFz0T" target="_blank" rel="noreferrer noopener   nofollow" title="whatsapp  ">
+                              <span class="sr-only">whatsapp</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#whatsapp"></use>
+                    </svg>
+                            </a> 
+               
+               <a class="tt" href="https://www.tiktok.com/@alshoura_egypt" target="_blank" rel="noreferrer noopener   nofollow" title="tiktok  ">
+                              <span class="sr-only">tiktok</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#tiktok"></use>
+                    </svg>
+                            </a>   <a class="tg" href="https://t.me/ELSHOURAEgypt" target="_blank" rel="noreferrer noopener   nofollow" title="telegram  ">
+                              <span class="sr-only">telegram</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#telegram"></use>
+                    </svg>
+                            </a>
+               
+               <a class="in" href="https://www.linkedin.com/in/%D8%AC%D8%B1%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89-elshoura-news-7729742a6/" target="_blank" 
+                                rel="noreferrer noopener   nofollow" title="linkedin  ">
+                              <span class="sr-only">linkedin</span>
+                            <svg class="icon">
+                        <use xlink:href="/themes/alshora/assets/images/icons.svg#linkedin"></use>
+                    </svg>
+                            </a>     
+               <a class="yt" href="https://www.pinterest.com/shouranews/" target="_blank" 
+                                rel="noreferrer noopener   nofollow" title="pinterest  ">
+                              <span class="sr-only">pinterest</span>
+                          
+ <svg xmlns="http://www.w3.org/2000/svg" width="384" height="512" viewBox="0 0 384 512">
+	<path fill="currentColor" d="M204 6.5C101.4 6.5 0 74.9 0 185.6C0 256 39.6 296 63.6 296c9.9 0 15.6-27.6 15.6-35.4c0-9.3-23.7-29.1-23.7-67.8c0-80.4 61.2-137.4 140.4-137.4c68.1 0 118.5 38.7 118.5 109.8c0 53.1-21.3 152.7-90.3 152.7c-24.9 0-46.2-18-46.2-43.8c0-37.8 26.4-74.4 26.4-113.4c0-66.2-93.9-54.2-93.9 25.8c0 16.8 2.1 35.4 9.6 50.7c-13.8 59.4-42 147.9-42 209.1c0 18.9 2.7 37.5 4.5 56.4c3.4 3.8 1.7 3.4 6.9 1.5c50.4-69 48.6-82.5 71.4-172.8c12.3 23.4 44.1 36 69.3 36c106.2 0 153.9-103.5 153.9-196.8C384 71.3 298.2 6.5 204 6.5" />
+</svg>
+                            </a>
+             
+            </div>
+
+    </aside>
+        
+<aside data-pushbar-id="left" data-pushbar-direction="left">
+ <div class="title">
+		<a href="/" title="الشورى">
+			<img src="/themes/alshora/assets/images/logo-pdf.png" width="100" alt="الشورى" loading="lazy" />
+		</a>
+		<span data-pushbar-close class="close push_right"> 
+            <svg class="icon">
+                    <use xlink:href="/themes/alshora/assets/images/icons.svg#close"></use>
+                </svg>
+		</span>
+	</div>
+            <iframe style="width:100%; height:600px;border:0;outline:0;"   scrolling="no" src="https://www.alshouranews.com/custom/digital/" loading="lazy" ></iframe>
+
+    </aside>
+
+
+  <div class="stick-btm">
+   
+      </div>
+
+     
+     <script type="text/javascript" src="/themes/alshora/assets/js/main.js?r=1.5.1"></script>
+
+  
+
+
+ <script>
+    var mucc = document.getElementsByClassName('c0');
+    for (var i = 0; i < mucc.length; i++) {
+        mucc[i].classList.add('active');
+    }
+ 
+
+</script>
+</body>
+</html>
